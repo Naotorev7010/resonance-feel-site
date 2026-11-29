@@ -91,51 +91,50 @@ const heroCast = [
   { name: "ベディ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ベディミニ.png" }
 ];
 
-function playHeroEntrance() {
-  if (!heroCharacters) return;
-  const shuffled = [...heroCast].sort(() => Math.random() - 0.5);
-  heroCharacters.innerHTML = "";
-  shuffled.forEach((character, index) => {
-    const side = index < 3 ? "left" : "right";
-    const slot = index % 3;
-    const figure = document.createElement("figure");
-    figure.className = "hero-char is-entering";
-    figure.dataset.side = side;
-    figure.dataset.slot = String(slot);
-    figure.style.animationDelay = `${0.1 + index * 0.16}s`;
-    const img = document.createElement("img");
-    img.src = character.src;
-    img.alt = character.name;
-    img.loading = "eager";
-    const caption = document.createElement("figcaption");
-    caption.textContent = character.name;
-    figure.append(img, caption);
-    heroCharacters.appendChild(figure);
-    figure.addEventListener("animationend", () => {
-      figure.classList.remove("is-entering");
-      figure.classList.add("is-landed");
-    }, { once: true });
-  });
+function landFigure(figure) {
+  figure.classList.remove("is-entering");
+  figure.classList.add("is-landed");
 }
 
-if (heroCharacters) {
-  if (reducedMotion.matches) {
-    // No fly-in for reduced motion: show the cast statically.
-    const shuffled = [...heroCast].sort(() => Math.random() - 0.5);
-    shuffled.forEach((character, index) => {
-      const side = index < 3 ? "left" : "right";
+function playHeroEntrance() {
+  if (!heroCharacters) return;
+  // Use the figures already in the HTML (so they show even if this script
+  // was cached), and reshuffle which character is on which side.
+  let figures = [...heroCharacters.querySelectorAll(".hero-char")];
+  if (figures.length === 0) {
+    heroCast.forEach((character) => {
       const figure = document.createElement("figure");
-      figure.className = "hero-char is-landed";
-      figure.dataset.side = side;
-      figure.dataset.slot = String(index % 3);
+      figure.className = "hero-char";
       const img = document.createElement("img");
       img.src = character.src;
       img.alt = character.name;
+      img.loading = "eager";
       const caption = document.createElement("figcaption");
       caption.textContent = character.name;
       figure.append(img, caption);
       heroCharacters.appendChild(figure);
     });
+    figures = [...heroCharacters.querySelectorAll(".hero-char")];
+  }
+  const shuffled = [...figures].sort(() => Math.random() - 0.5);
+  shuffled.forEach((figure, index) => {
+    const side = index < 3 ? "left" : "right";
+    const slot = index % 3;
+    figure.dataset.side = side;
+    figure.dataset.slot = String(slot);
+    figure.style.animationDelay = `${0.1 + index * 0.16}s`;
+    figure.classList.remove("is-landed");
+    figure.classList.add("is-entering");
+    // Restart the CSS animation even if the class was already present.
+    void figure.offsetWidth;
+    figure.addEventListener("animationend", () => landFigure(figure), { once: true });
+    window.setTimeout(() => landFigure(figure), 1400 + index * 160);
+  });
+}
+
+if (heroCharacters) {
+  if (reducedMotion.matches) {
+    [...heroCharacters.querySelectorAll(".hero-char")].forEach((figure) => landFigure(figure));
   } else {
     playHeroEntrance();
   }
