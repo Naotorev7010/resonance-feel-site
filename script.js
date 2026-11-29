@@ -79,7 +79,7 @@ if (!reducedMotion.matches) {
   });
 }
 
-/* Hero character entrance: 6 characters, 3 from the left, 3 from the right, random assignment. Hero only. */
+/* Hero character entrance: characters enter from the left in left-to-right slot order, with a random character in each slot. Hero only. */
 const heroCharacters = document.querySelector(".hero-characters");
 const replayEntrance = document.querySelector("#replay-hero-entrance");
 const heroCast = [
@@ -121,13 +121,13 @@ function playHeroEntrance() {
     const slot = index % 3;
     figure.dataset.side = side;
     figure.dataset.slot = String(slot);
-    figure.style.animationDelay = `${0.1 + index * 0.16}s`;
+    figure.style.animationDelay = `${0.15 + index * 0.3}s`;
     figure.classList.remove("is-landed");
     figure.classList.add("is-entering");
     // Restart the CSS animation even if the class was already present.
     void figure.offsetWidth;
     figure.addEventListener("animationend", () => landFigure(figure), { once: true });
-    window.setTimeout(() => landFigure(figure), 1400 + index * 160);
+    window.setTimeout(() => landFigure(figure), 1300 + index * 300);
   });
 }
 
