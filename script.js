@@ -105,6 +105,7 @@ function playHeroEntrance() {
     heroCast.forEach((character) => {
       const figure = document.createElement("figure");
       figure.className = "hero-char";
+      figure.dataset.char = character.name;
       const img = document.createElement("img");
       img.src = character.src;
       img.alt = character.name;
