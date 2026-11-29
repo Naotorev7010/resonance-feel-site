@@ -339,3 +339,10 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Keep non-heading copy consistent while preserving decorative marks. */
+body { font-size: 15px !important; }
+body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .hero-sigil, .hero-sigil *, .battle-decoration, .tile-icon, .note-symbol, .phase-icon, .side-icon, .versus, .card-type-icon, .brand-mark, .back-to-top) {
+  font-size: 15px !important;
+}
