@@ -109,9 +109,7 @@ function playHeroEntrance() {
       img.src = character.src;
       img.alt = character.name;
       img.loading = "eager";
-      const caption = document.createElement("figcaption");
-      caption.textContent = character.name;
-      figure.append(img, caption);
+      figure.append(img);
       heroCharacters.appendChild(figure);
     });
     figures = [...heroCharacters.querySelectorAll(".hero-char")];
