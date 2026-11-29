@@ -408,8 +408,9 @@ body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark
 
 /* Left characters: bottom row on desktop, clear of headline, buttons and logo. */
 @media (min-width: 1101px) {
-  .hero { min-height: 880px; }
-  .hero-char[data-side="left"] { top: auto; bottom: 24px; width: clamp(72px, 8vw, 96px); }
+  .hero { min-height: 780px; }
+  .hero-art { width: min(70vmin, 560px); }
+  .hero-char[data-side="left"] { top: auto; bottom: 20px; width: clamp(64px, 7vw, 80px); }
   .hero-char[data-side="left"][data-slot="0"] { left: 11%; }
   .hero-char[data-side="left"][data-slot="1"] { left: 27%; }
   .hero-char[data-side="left"][data-slot="2"] { left: 43%; }
