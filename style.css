@@ -249,7 +249,7 @@ img { display: block; max-width: 100%; }
 .manual-cta p:not(.eyebrow) { margin: 15px 0 24px; color: #d1d4c8; font-size: 13px; }
 .button-light { background: var(--paper); color: var(--ink); }
 .button-light:hover { background: #fff; }
-.mascot { position: absolute; z-index: 1; right: max(10vw, calc((100vw - var(--content)) / 2 + 40px)); bottom: -28px; width: 230px; max-height: 300px; object-fit: contain; object-position: bottom; }
+.mascot { position: absolute; z-index: 1; right: max(10vw, calc((100vw - var(--content)) / 2 + 40px)); bottom: -28px; width: 300px; max-height: 300px; object-fit: contain; object-position: bottom; }
 
 .site-footer { display: flex; min-height: 88px; align-items: center; justify-content: space-between; gap: 20px; padding: 17px max(5vw, calc((100vw - var(--content)) / 2)); }
 .footer-brand { font-size: 12px; }
