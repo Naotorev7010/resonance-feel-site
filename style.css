@@ -419,10 +419,10 @@ body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark
   .hero-char[data-side="right"][data-slot="1"] { left: 68%; }
   .hero-char[data-side="right"][data-slot="2"] { left: 83%; }
   /* Unify visible height to Bedi's: widths/bottoms from each image's alpha bbox. */
-  .hero-char[data-char="トウカ"] { width: 103px; bottom: -4px; }
-  .hero-char[data-char="フェン"] { width: 94px; bottom: 0px; }
-  .hero-char[data-char="ムサシ"] { width: 107px; bottom: 5px; }
-  .hero-char[data-char="リリス"] { width: 90px; bottom: 12px; }
-  .hero-char[data-char="ミシロ"] { width: 95px; bottom: 2px; }
+  .hero-char[data-char="トウカ"] { width: 104px; bottom: -4px; }
+  .hero-char[data-char="フェン"] { width: 100px; bottom: -1px; }
+  .hero-char[data-char="ムサシ"] { width: 114px; bottom: 2px; }
+  .hero-char[data-char="リリス"] { width: 91px; bottom: 12px; }
+  .hero-char[data-char="ミシロ"] { width: 104px; bottom: -2px; }
   .hero-char[data-char="ベディ"] { width: 80px; bottom: 20px; }
 }
