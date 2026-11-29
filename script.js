@@ -57,3 +57,24 @@ if ("IntersectionObserver" in window && trackedSections.length > 0) {
 
   trackedSections.forEach((section) => sectionObserver.observe(section));
 }
+const glitchLogos = [...document.querySelectorAll(".glitch-logo")];
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+if (!reducedMotion.matches) {
+  glitchLogos.forEach((logo, index) => {
+    const triggerGlitch = () => {
+      logo.classList.add("is-glitching");
+      window.setTimeout(() => logo.classList.remove("is-glitching"), 220);
+    };
+
+    const scheduleGlitch = () => {
+      window.setTimeout(() => {
+        triggerGlitch();
+        scheduleGlitch();
+      }, 2800 + Math.random() * 4200 + index * 260);
+    };
+
+    logo.addEventListener("pointerenter", triggerGlitch);
+    scheduleGlitch();
+  });
+}
