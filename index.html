@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <meta name="description" content="ボードゲーム Resonance Feel の遊び方を、準備からバトルまでわかりやすく紹介します。">
+  <title>遊び方ガイド | Resonance Feel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Resonance Feel トップ">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RESONANCE <b>FEEL</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="メニューを開く">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="メインメニュー">
+      <a href="#about">ゲーム紹介</a>
+      <a href="#how-to-play">ゲームの流れ</a>
+      <a href="#battle">バトル</a>
+      <a href="#cards">カード</a>
+      <a class="nav-cta" href="#quick-start">さっそく遊ぶ <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BOARD GAME / RULE GUIDE</p>
+        <h1>ひと振りごとに、<br><span>物語が動き出す。</span></h1>
+        <p class="hero-copy">進むか、戦うか、それとも手を組むか。<br>選択が響き合うボードゲーム「Resonance Feel」の遊び方。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#quick-start">ゲームをはじめる <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#how-to-play">ルールを読む <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-meta"><span>STRATEGY &amp; LUCK</span><i></i><span>ROLL THE DICE</span><i></i><span>MAKE YOUR CHOICE</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span>
+        <span class="orbit-dot dot-three"></span>
+        <div class="hero-sigil">RF<span>✳</span></div>
+        <div class="hero-caption">EVERY TURN<br>CHANGES THE STORY</div>
+      </div>
+      <a class="hero-scroll" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">01</span> ABOUT THE GAME</p>
+        <h2>最後まで立っていた<br>プレイヤーが勝者。</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">マップを進み、カードを使い、時にはほかのプレイヤーとバトル。相手のHPを0にして、最後のひとりを目指そう。</p>
+        <div class="about-note">
+          <span class="note-symbol" aria-hidden="true">✳</span>
+          <p>めざすのは、<strong>他のキャラクターのHPを0にすること。</strong>サイコロと手札を味方につけて、勝利への道を切り開こう。</p>
+        </div>
+      </div>
+      <div class="stat-strip" aria-label="ゲームのポイント">
+        <div><strong>01</strong><span>キャラクターを選ぶ</span></div>
+        <div><strong>02</strong><span>マップを移動する</span></div>
+        <div><strong>03</strong><span>バトルで生き残る</span></div>
+      </div>
+    </section>
+
+    <section class="section quick-section" id="quick-start">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">02</span> QUICK START</p>
+        <h2>準備ができたら、<br>ゲームスタート。</h2>
+      </div>
+      <div class="setup-layout">
+        <div class="setup-steps">
+          <article class="setup-step">
+            <span class="step-number">STEP 01</span>
+            <div><h3>キャラクターを選ぶ</h3><p>じゃんけんで選ぶ順番を決め、勝った人からキャラクターを選びます。最初に勝った人が最初のターンを行います。</p></div>
+          </article>
+          <article class="setup-step">
+            <span class="step-number">STEP 02</span>
+            <div><h3>手札を用意する</h3><p>カードをシャッフルして各プレイヤーに5枚配ります。選んだキャラクターの固有カードを加えて準備完了（ベディを選んだ場合は合計7枚）。</p></div>
+          </article>
+          <article class="setup-step">
+            <span class="step-number">STEP 03</span>
+            <div><h3>ターンをくり返す</h3><p>ドロー、移動、バトル、エンドの順に進行。ほかのキャラクターのHPを0にして、最後まで残ろう。</p></div>
+          </article>
+        </div>
+        <figure class="board-figure">
+          <img src="Resonance%20Feel/ボードゲームテストプレイ用データ/Mapボード全体-web.jpg" alt="レンガ模様の背景に回復・カード・戦闘などのマスが配置されたResonance Feelのゲームマップ" loading="lazy">
+          <figcaption><span>THE MAP</span> 進む先は、あなた次第。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section flow-section" id="how-to-play">
+      <div class="section-heading heading-light">
+        <p class="eyebrow"><span class="section-index">03</span> TURN SEQUENCE</p>
+        <h2>ひとつのターンは、<br>4つのフェーズで進む。</h2>
+      </div>
+      <div class="phase-grid">
+        <article class="phase-card">
+          <span class="phase-number">01</span><span class="phase-icon" aria-hidden="true">＋</span>
+          <h3>ドローフェーズ</h3><p>山札からカードを1枚引く。</p><span class="phase-tag">DRAW</span>
+        </article>
+        <article class="phase-card">
+          <span class="phase-number">02</span><span class="phase-icon" aria-hidden="true">↗</span>
+          <h3>移動フェーズ</h3><p>サイコロを振り、出た目の数だけマップを移動。マスの効果を解決する。</p><span class="phase-tag">MOVE</span>
+        </article>
+        <article class="phase-card">
+          <span class="phase-number">03</span><span class="phase-icon" aria-hidden="true">⚔</span>
+          <h3>バトルフェーズ</h3><p>同じマスにキャラクターがいたらバトル。攻撃するかどうかを選ぶ。</p><span class="phase-tag">BATTLE</span>
+        </article>
+        <article class="phase-card">
+          <span class="phase-number">04</span><span class="phase-icon" aria-hidden="true">↻</span>
+          <h3>エンドフェーズ</h3><p>ターンを終えて、次のプレイヤーへ。</p><span class="phase-tag">END</span>
+        </article>
+      </div>
+      <p class="phase-footnote"><span aria-hidden="true">!</span> 山札がなくなったら、墓地のカードをシャッフルして新しい山札にします。</p>
+    </section>
+
+    <section class="section movement-section" id="map">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">04</span> MAP & MOVEMENT</p>
+        <h2>マスの効果を使って、<br>戦いを有利に。</h2>
+        <p class="heading-copy">止まったマスによって、カードを引いたり、HPを回復したり。マップを見て進む道を選ぼう。</p>
+      </div>
+      <div class="tile-grid">
+        <article class="tile-card"><span class="tile-icon tile-blue">▧</span><div><h3>ドローマス</h3><p>山札からカードを1枚引く。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-green">＋</span><div><h3>回復マス</h3><p>キャラクターのHPを1回復する。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-red">⚔</span><div><h3>強制戦闘マス</h3><p>指定したプレイヤーと戦闘を行う。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-blue">♧</span><div><h3>罠マス</h3><p>止まったキャラクターに3ダメージ。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-violet">↔</span><div><h3>入れ替えマス</h3><p>山札の上から4枚を見て、好きな順番で戻す。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-gold">↻</span><div><h3>サイコロマス</h3><p>もう一度サイコロを振る。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-violet">◎</span><div><h3>ワープマス</h3><p>止まったマス以外の、同じマークのマスへ移動。</p></div></article>
+        <article class="tile-card"><span class="tile-icon tile-gold">✦</span><div><h3>スタート・中央マス</h3><p>スタート地点ではHPを3回復。中央マスではHPを5回復。</p></div></article>
+      </div>
+      <p class="movement-tip"><span aria-hidden="true">↗</span> 進む方向は自由。ただし、一度通った道を後戻りすることはできません。</p>
+    </section>
+
+    <section class="section battle-section" id="battle">
+      <div class="battle-decoration" aria-hidden="true">BATTLE</div>
+      <div class="section-heading heading-light">
+        <p class="eyebrow"><span class="section-index">05</span> BATTLE</p>
+        <h2>読み合いを制して、<br>相手のHPを削れ。</h2>
+        <p class="heading-copy">同じマスで出会ったらバトル開始。攻撃側と防御側、それぞれの選択が勝敗を分ける。</p>
+      </div>
+      <div class="battle-flow">
+        <article class="battle-side attack-side">
+          <span class="side-label">ATTACK SIDE</span><span class="side-icon" aria-hidden="true">⚔</span>
+          <h3>攻撃側</h3>
+          <p>このバトルで攻撃するか、しないかを選ぶ。攻撃する場合はサイコロを振り、出た目とキャラクターのATKを合計して攻撃力にする。</p>
+          <div class="formula"><span>サイコロ</span><b>＋</b><span>ATK</span><b>＝</b><span>攻撃力</span></div>
+        </article>
+        <div class="versus" aria-label="対戦">VS</div>
+        <article class="battle-side defend-side">
+          <span class="side-label">DEFENSE SIDE</span><span class="side-icon" aria-hidden="true">◇</span>
+          <h3>防御側</h3>
+          <p>「防御」か「回避」を選ぶ。防御ならサイコロの出目とDEFを合計。攻撃力が防御力を上回った分だけダメージを受ける。</p>
+          <div class="formula"><span>サイコロ</span><b>＋</b><span>DEF</span><b>＝</b><span>防御力</span></div>
+        </article>
+      </div>
+      <div class="battle-notes">
+        <p><span>回避</span> 防御側と攻撃側がサイコロを振り、防御側の出目が上回れば攻撃は無効。</p>
+        <p><span>同値の場合</span> 攻撃力と防御力が同じなら、ダメージは発生しない。</p>
+        <p><span>カードの順番</span> カードを使うときは防御側から宣言し、その後に攻撃側。効果は攻撃側のカードを優先して処理。</p>
+      </div>
+    </section>
+
+    <section class="section cards-section" id="cards">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">06</span> CARD GUIDE</p>
+        <h2>カードを切るタイミングが、<br>勝負のカギ。</h2>
+        <p class="heading-copy">カードは全部で5種類。効果と使えるフェーズをチェックしよう。</p>
+      </div>
+      <div class="card-type-grid">
+        <article class="card-type"><span class="card-index">01 / BATTLE</span><span class="card-type-icon icon-red">⚔</span><h3>戦闘カード</h3><p>攻撃に使い、攻撃力を上げるなどの効果を発揮。</p><span class="card-phase">バトル中</span></article>
+        <article class="card-type"><span class="card-index">02 / DEFENSE</span><span class="card-type-icon icon-blue">◇</span><h3>防御カード</h3><p>防御や回避を助け、攻撃をしのぐ。</p><span class="card-phase">バトル中</span></article>
+        <article class="card-type"><span class="card-index">03 / RECOVERY</span><span class="card-type-icon icon-green">＋</span><h3>回復カード</h3><p>キャラクターのHPを回復する。</p><span class="card-phase">移動フェーズの最初</span></article>
+        <article class="card-type"><span class="card-index">04 / OTHER</span><span class="card-type-icon icon-violet">✳</span><h3>その他カード</h3><p>移動や手札など、さまざまな効果を持つ。</p><span class="card-phase">移動フェーズの最初</span></article>
+        <article class="card-type unique-card"><span class="card-index">05 / UNIQUE</span><span class="card-type-icon icon-gold">★</span><h3>固有カード</h3><p>キャラクターごとの特別なカード。使いどころを見極めよう。</p><span class="card-phase">移動フェーズの最初 / バトル中</span></article>
+      </div>
+      <div class="card-rules">
+        <span class="rules-label">CARD RULE</span>
+        <p>カードの使用は、<strong>全種類あわせて1ターンに1回まで。</strong>戦闘・防御・回復・その他カードは使用後に墓地へ送ります。</p>
+        <p>固有カードは最大3回まで使用可能。1回目は任意のタイミング、2回目はHPが20以下、3回目はHPが10以下のときに使用できます（それぞれの条件で1回ずつ）。</p>
+      </div>
+    </section>
+
+    <section class="section character-section" id="characters">
+      <div class="character-intro">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="section-index">07</span> CHARACTERS</p>
+          <h2>どのキャラクターで、<br>勝利をつかむ？</h2>
+        </div>
+        <p class="heading-copy">個性豊かなキャラクターからひとりを選んでゲーム開始。固有カードも戦略に取り入れよう。</p>
+      </div>
+      <div class="character-grid">
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/トウカミニ.png" alt="" loading="lazy"><div><span>CHARACTER 01</span><h3>トウカ</h3></div></article>
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/フェンミニ.png" alt="" loading="lazy"><div><span>CHARACTER 02</span><h3>フェン</h3></div></article>
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ムサシミニ.png" alt="" loading="lazy"><div><span>CHARACTER 03</span><h3>ムサシ</h3></div></article>
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/リリスミニ.png" alt="" loading="lazy"><div><span>CHARACTER 04</span><h3>リリス</h3></div></article>
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ミシロミニ.png" alt="" loading="lazy"><div><span>CHARACTER 05</span><h3>ミシロ</h3></div></article>
+        <article class="character-card"><img src="Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ベディミニ.png" alt="" loading="lazy"><div><span>CHARACTER 06</span><h3>ベディ</h3></div></article>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">08</span> FAQ</p>
+        <h2>迷ったときは、<br>ここをチェック。</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary><span>Q</span>どうなったらゲームに勝てる？</summary><p>他のキャラクターのHPを0にし、最後のひとりになったプレイヤーが勝利です。</p></details>
+        <details class="faq-item"><summary><span>Q</span>1ターンにカードを何枚使える？</summary><p>カードは種類を問わず、1ターンにつき1回まで使用できます。</p></details>
+        <details class="faq-item"><summary><span>Q</span>固有カードはいつ再使用できる？</summary><p>1回目は任意のタイミング。2回目は自分のHPが20以下、3回目は10以下になったときに再使用できます。</p></details>
+        <details class="faq-item"><summary><span>Q</span>回避に成功したとき、攻撃カードは使える？</summary><p>回避を選んだ場合、攻撃側は攻撃カードを使用できず、そのカード効果も発動しません。</p></details>
+      </div>
+    </section>
+
+    <section class="manual-cta">
+      <div class="manual-cta-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE COMPLETE RULEBOOK</p>
+        <h2>もっと詳しいルールは、<br>ルールブックで。</h2>
+        <p>細かなカード効果やバトルの例は、ルールブックを確認してください。</p>
+        <a class="button button-light" href="Resonance%20Feel/ルールブック出力/ルール説明書-01.jpg" target="_blank" rel="noopener">ルールブックを開く <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="mascot" src="Resonance%20Feel/ボードゲーム：キャラクター/マスコットキャラクター「オロレオ」.png" alt="Resonance Feelのマスコットキャラクター、オロレオ" loading="lazy">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span>RESONANCE <b>FEEL</b></span></a>
+    <p>PLAY YOUR STORY. FIND YOUR RESONANCE.</p>
+    <span class="copyright">© Resonance Feel</span>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="ページの先頭へ">↑</a>
+</body>
+</html>
