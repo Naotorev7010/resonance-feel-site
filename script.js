@@ -78,3 +78,68 @@ if (!reducedMotion.matches) {
     scheduleGlitch();
   });
 }
+
+/* Hero character entrance: 6 characters, 3 from the left, 3 from the right, random assignment. Hero only. */
+const heroCharacters = document.querySelector(".hero-characters");
+const replayEntrance = document.querySelector("#replay-hero-entrance");
+const heroCast = [
+  { name: "トウカ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/トウカミニ.png" },
+  { name: "フェン", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/フェンミニ.png" },
+  { name: "ムサシ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ムサシミニ.png" },
+  { name: "リリス", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/リリスミニ.png" },
+  { name: "ミシロ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ミシロミニ.png" },
+  { name: "ベディ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/ベディミニ.png" }
+];
+
+function playHeroEntrance() {
+  if (!heroCharacters) return;
+  const shuffled = [...heroCast].sort(() => Math.random() - 0.5);
+  heroCharacters.innerHTML = "";
+  shuffled.forEach((character, index) => {
+    const side = index < 3 ? "left" : "right";
+    const slot = index % 3;
+    const figure = document.createElement("figure");
+    figure.className = "hero-char is-entering";
+    figure.dataset.side = side;
+    figure.dataset.slot = String(slot);
+    figure.style.animationDelay = `${0.1 + index * 0.16}s`;
+    const img = document.createElement("img");
+    img.src = character.src;
+    img.alt = character.name;
+    img.loading = "eager";
+    const caption = document.createElement("figcaption");
+    caption.textContent = character.name;
+    figure.append(img, caption);
+    heroCharacters.appendChild(figure);
+    figure.addEventListener("animationend", () => {
+      figure.classList.remove("is-entering");
+      figure.classList.add("is-landed");
+    }, { once: true });
+  });
+}
+
+if (heroCharacters) {
+  if (reducedMotion.matches) {
+    // No fly-in for reduced motion: show the cast statically.
+    const shuffled = [...heroCast].sort(() => Math.random() - 0.5);
+    shuffled.forEach((character, index) => {
+      const side = index < 3 ? "left" : "right";
+      const figure = document.createElement("figure");
+      figure.className = "hero-char is-landed";
+      figure.dataset.side = side;
+      figure.dataset.slot = String(index % 3);
+      const img = document.createElement("img");
+      img.src = character.src;
+      img.alt = character.name;
+      const caption = document.createElement("figcaption");
+      caption.textContent = character.name;
+      figure.append(img, caption);
+      heroCharacters.appendChild(figure);
+    });
+  } else {
+    playHeroEntrance();
+  }
+  if (replayEntrance) {
+    replayEntrance.addEventListener("click", playHeroEntrance);
+  }
+}
