@@ -137,7 +137,7 @@ img { display: block; max-width: 100%; }
 .about-note strong { color: var(--ink); }
 .note-symbol { color: #8cb550; font-size: 29px; }
 .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 64px; border-top: 1px solid rgba(17,19,18,.15); }
-.stat-strip div { display: flex; align-items: center; gap: 15px; padding: 18px 0; border-bottom: 1px solid rgba(17,19,18,.15); }
+.stat-strip div, .stat-strip a { display: flex; align-items: center; gap: 15px; padding: 18px 0; border-bottom: 1px solid rgba(17,19,18,.15); }
 .stat-strip strong { color: #7e9f4b; font-family: Georgia, serif; font-size: 20px; font-weight: 400; }
 .stat-strip span { font-size: 13px; }
 
@@ -298,7 +298,7 @@ img { display: block; max-width: 100%; }
   .about-grid { grid-template-columns: 1fr; gap: 20px; }
   .about-lead { font-size: 17px; }
   .stat-strip { grid-template-columns: 1fr; margin-top: 34px; }
-  .stat-strip div { padding: 12px 0; }
+  .stat-strip div, .stat-strip a { padding: 12px 0; }
   .setup-layout { grid-template-columns: 1fr; gap: 28px; }
   .setup-step { grid-template-columns: 67px 1fr; gap: 12px; }
   .step-number { font-size: 10px; }
