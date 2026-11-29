@@ -405,3 +405,12 @@ body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark
   .hero-char.is-landed img { animation: none !important; }
   .hero-char figcaption { opacity: 1; transition: none; }
 }
+
+/* Left characters: bottom row on desktop, clear of headline, buttons and logo. */
+@media (min-width: 1101px) {
+  .hero { min-height: 880px; }
+  .hero-char[data-side="left"] { top: auto; bottom: 24px; width: clamp(72px, 8vw, 96px); }
+  .hero-char[data-side="left"][data-slot="0"] { left: 11%; }
+  .hero-char[data-side="left"][data-slot="1"] { left: 27%; }
+  .hero-char[data-side="left"][data-slot="2"] { left: 43%; }
+}
