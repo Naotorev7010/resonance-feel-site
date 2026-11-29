@@ -369,7 +369,7 @@ body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark
 }
 
 /* Hero character entrance: 6 characters fly in from the edges, hero only. */
-.hero-replay { display: inline-flex; margin-top: 28px; padding: 0; border: 0; background: transparent; color: var(--lime); font-size: 5px !important; cursor: pointer; }
+.hero-replay { display: inline-flex; margin-top: 28px; padding: 0; border: 0; background: transparent; color: var(--lime); font-size: 7px !important; cursor: pointer; }
 .hero-replay span { margin-left: 8px; }
 .hero-characters { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .hero-char { position: absolute; width: clamp(84px, 11vw, 150px); margin: 0; text-align: center; }
