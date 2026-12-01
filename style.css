@@ -177,6 +177,7 @@ img { display: block; max-width: 100%; }
 .phase-card:first-child { border-left: 1px solid rgba(255,255,255,.13); }
 .phase-number { color: #9a9e95; font-family: Georgia, serif; font-size: 13px; }
 .phase-icon { display: grid; width: 39px; height: 39px; margin: 23px 0 13px; place-items: center; border-radius: 50%; background: var(--lime); color: var(--ink); font-size: 23px; }
+.phase-icon svg { display: block; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .phase-card:nth-child(3) .phase-icon { background: var(--red); }
 .phase-card h3 { margin: 0; font-size: 14px; font-weight: 500; }
 .phase-card p { margin: 9px 0 20px; color: var(--muted); font-size: 12px; }
