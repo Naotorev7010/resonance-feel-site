@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <meta name="description" content="Resonance Feelで使用する戦闘・防御・回復・その他・固有カードの効果を確認できます。">
+  <title>カード効果一覧 | Resonance Feel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cards.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="card-library-page">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html#top" aria-label="Resonance Feel トップ">
+      <span class="logo-mark brand-logo glitch-logo" aria-hidden="true">
+        <span class="logo-ring"></span>
+        <span class="logo-word logo-word-one" data-text="Resonance">Resonance</span>
+        <span class="logo-word logo-word-two" data-text="Feel">Feel</span>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="メニューを開く">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="メインメニュー">
+      <a href="index.html#about">ゲーム紹介</a>
+      <a href="index.html#how-to-play">ゲームの流れ</a>
+      <a href="index.html#battle">バトル</a>
+      <a href="cards.html" aria-current="page">カード効果</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card-library-hero" id="top">
+      <div class="card-library-hero-inner">
+        <p class="card-library-eyebrow">RESONANCE FEEL / CARD LIBRARY</p>
+        <h1>一枚のカードが、<br><span>戦況を変える。</span></h1>
+        <p>効果と使えるタイミングを確認して、ここぞという場面でカードを切ろう。</p>
+      </div>
+    </section>
+
+    <section class="card-usage" aria-labelledby="usage-heading">
+      <div class="card-usage-heading">
+        <p class="catalog-index">RULES</p>
+        <h2 id="usage-heading">使用タイミングと共通ルール</h2>
+      </div>
+      <div class="card-usage-grid">
+        <article><span class="usage-number">01</span><h3>1ターンに1枚</h3><p>種類を問わず、カードは全体で1ターンに1回まで使用できます。使用したカードは墓地へ送ります。</p></article>
+        <article><span class="usage-number">02</span><h3>バトル中に使う</h3><p>戦闘・防御カードはバトル中に使用します。カードの宣言は防御側から行い、効果は攻撃側のカードを優先して処理します。</p></article>
+        <article><span class="usage-number">03</span><h3>移動フェーズの最初</h3><p>回復・その他カードは移動フェーズの最初に使用します。移動を始める前に、使うカードを選びましょう。</p></article>
+        <article><span class="usage-number">04</span><h3>固有カードは最大3回</h3><p>1回目は任意のタイミング、2回目は自分のHPが20以下、3回目はHPが10以下のときに使用できます。</p></article>
+      </div>
+      <p class="card-usage-note">回避が選ばれた場合、攻撃側は攻撃カードを使用できません。各カードの追加条件がある場合は、カードの記載を優先してください。</p>
+    </section>
+
+    <nav class="card-category-nav" aria-label="カードの種類">
+      <a href="#battle-cards">戦闘カード</a>
+      <a href="#defense-cards">防御カード</a>
+      <a href="#recovery-cards">回復カード</a>
+      <a href="#other-cards">その他カード</a>
+      <a href="#unique-cards">固有カード</a>
+    </nav>
+
+    <section class="catalog-section catalog-section--light" id="battle-cards">
+      <div class="catalog-section-heading">
+        <p class="catalog-index">01 / BATTLE</p>
+        <h2>戦闘カード</h2>
+        <p>攻撃時に使い、攻撃力や攻撃方法を変えるカードです。</p>
+      </div>
+      <div class="effect-grid">
+        <article class="effect-card"><span class="effect-label">攻撃力</span><h3>攻撃サイコロ +1</h3><p>攻撃サイコロの出目に1を加えます。</p></article>
+        <article class="effect-card"><span class="effect-label">攻撃力</span><h3>攻撃サイコロ +2</h3><p>攻撃サイコロの出目に2を加えます。</p></article>
+        <article class="effect-card"><span class="effect-label">攻撃力</span><h3>攻撃サイコロ +3</h3><p>攻撃サイコロの出目に3を加えます。</p></article>
+        <article class="effect-card"><span class="effect-label">攻撃力</span><h3>攻撃力 +5</h3><p>この攻撃の攻撃力を5上げます。</p></article>
+        <article class="effect-card"><span class="effect-label">代償あり</span><h3>HP -4 / 攻撃力 +10</h3><p>自分のHPを4減らす代わりに、この攻撃の攻撃力を10上げます。</p></article>
+        <article class="effect-card"><span class="effect-label">妨害</span><h3>回避不可</h3><p>この攻撃に対して、相手は回避を選べません。</p></article>
+        <article class="effect-card"><span class="effect-label">回復</span><h3>相手のHPを吸収</h3><p>相手のHPが減った場合、減少した分だけ自分のHPを回復します。</p></article>
+        <article class="effect-card"><span class="effect-label">一撃必殺</span><h3>3個のサイコロでゾロ目</h3><p>サイコロを3個振り、ゾロ目なら相手のHPを0にします。ゾロ目でなければ攻撃力は0になります。</p></article>
+        <article class="effect-card"><span class="effect-label">範囲攻撃</span><h3>5マス以内に3ダメージ</h3><p>5マス以内の対象に3ダメージを与えます。</p></article>
+        <article class="effect-card"><span class="effect-label">範囲攻撃</span><h3>8マス以内に3ダメージ</h3><p>8マス以内の対象に3ダメージを与えます。</p></article>
+        <article class="effect-card"><span class="effect-label">手札</span><h3>手札を1枚交換</h3><p>指定したプレイヤーと、手札を1枚交換します。</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="defense-cards">
+      <div class="catalog-section-heading">
+        <p class="catalog-index">02 / DEFENSE</p>
+        <h2>防御カード</h2>
+        <p>相手の攻撃をしのぎ、受けるダメージを抑えるカードです。</p>
+      </div>
+      <div class="effect-grid">
+        <article class="effect-card effect-card--dark"><span class="effect-label">防御力</span><h3>防御サイコロ +1</h3><p>防御サイコロの出目に1を加えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">防御力</span><h3>防御サイコロ +2</h3><p>防御サイコロの出目に2を加えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">防御力</span><h3>防御サイコロ +3</h3><p>防御サイコロの出目に3を加えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">防御力</span><h3>防御サイコロを3個振る</h3><p>防御判定でサイコロを3個振ります。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">反射</span><h3>受けたダメージを反射</h3><p>受けたダメージを相手に返します。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">無効化</span><h3>無敵化</h3><p>このバトルで受けるダメージを無効化します。</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section catalog-section--light" id="recovery-cards">
+      <div class="catalog-section-heading">
+        <p class="catalog-index">03 / RECOVERY</p>
+        <h2>回復カード</h2>
+        <p>移動フェーズの最初に使用し、記載された値だけHPを回復します。</p>
+      </div>
+      <div class="effect-grid effect-grid--compact">
+        <article class="effect-card"><span class="effect-label">回復</span><h3>HP回復 +2</h3><p>自分のHPを2回復します。</p></article>
+        <article class="effect-card"><span class="effect-label">回復</span><h3>おにぎり</h3><p>自分のHPを2回復します。</p></article>
+        <article class="effect-card"><span class="effect-label">回復</span><h3>HP回復 +3</h3><p>自分のHPを3回復します。</p></article>
+        <article class="effect-card"><span class="effect-label">回復</span><h3>HP回復 +4</h3><p>自分のHPを4回復します。</p></article>
+        <article class="effect-card"><span class="effect-label">回復</span><h3>HP回復 +6</h3><p>自分のHPを6回復します。</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="other-cards">
+      <div class="catalog-section-heading">
+        <p class="catalog-index">04 / OTHER</p>
+        <h2>その他カード</h2>
+        <p>移動や手札、他のプレイヤーへの干渉など、さまざまな効果があります。</p>
+      </div>
+      <div class="effect-grid">
+        <article class="effect-card effect-card--dark"><span class="effect-label">手札</span><h3>カードを渡す</h3><p>自分の手札からカードを1枚、他のプレイヤーに渡します。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">手札妨害</span><h3>相手のカードを捨てる</h3><p>指定したプレイヤーの手札を1枚捨てさせます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">手札妨害</span><h3>相手のカードをランダムに捨てる</h3><p>指定したプレイヤーの手札からカードを1枚、ランダムに捨てます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">ドロー</span><h3>山札から2枚引く</h3><p>山札からカードを2枚引きます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">手札交換</span><h3>手札を1枚交換</h3><p>指定したプレイヤーと手札を1枚交換します。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">行動妨害</span><h3>1ターンスキップ</h3><p>指定したプレイヤーの行動を1ターン飛ばします。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">ダメージ</span><h3>ダメージを共有</h3><p>指定したプレイヤーの間で、受けるダメージを共有します。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">移動</span><h3>方向転換</h3><p>移動する方向を変えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">移動</span><h3>来た道を戻る</h3><p>通常は戻れない、すでに通った道を戻ることができます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">移動力</span><h3>移動サイコロ +1</h3><p>移動時のサイコロの出目に1を加えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">移動力</span><h3>移動サイコロ +2</h3><p>移動時のサイコロの出目に2を加えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">相打ち</span><h3>自分のHPが0になるとき</h3><p>自分のHPが0になるとき、指定したプレイヤーのHPも0にします。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">集合</span><h3>プレイヤーを自分のマスに集める</h3><p>他のプレイヤーを自分のいるマスに移動させます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">範囲攻撃</span><h3>自分の周囲3マスに5ダメージ</h3><p>自分を含め、3マス以内にいるプレイヤーに5ダメージを与えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">効果移し替え</span><h3>2ターン効果を移す</h3><p>2ターンの間、自分が受けるプレイヤーへの効果を、他のプレイヤーに移し替えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">範囲攻撃</span><h3>5マス以内に3ダメージ</h3><p>5マス以内の対象に3ダメージを与えます。</p></article>
+        <article class="effect-card effect-card--dark"><span class="effect-label">範囲攻撃</span><h3>8マス以内に3ダメージ</h3><p>8マス以内の対象に3ダメージを与えます。</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section catalog-section--light" id="unique-cards">
+      <div class="catalog-section-heading">
+        <p class="catalog-index">05 / UNIQUE</p>
+        <h2>固有カード</h2>
+        <p>キャラクターごとに異なる切り札。使える回数とタイミングを見極めましょう。</p>
+      </div>
+      <div class="unique-effect-grid">
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/toka-isshoku-sokuhatsu.jpg" alt="トウカの固有カード「一触即発」" loading="lazy">
+          <div><span class="effect-label">トウカ</span><h3>一触即発</h3><p>指定したプレイヤーと戦闘を行います。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/fen-kagerou.jpg" alt="フェンの固有カード「影狼」" loading="lazy">
+          <div><span class="effect-label">フェン</span><h3>影狼</h3><p>次の自分の手番が来るまで、受けるダメージを反射します。罠によるダメージは反射できません。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/beddi-lance.jpg" alt="ベディの固有カード「聖槍・抜錨」" loading="lazy">
+          <div><span class="effect-label">ベディ</span><h3>聖槍・抜錨</h3><p>次の自分の手番が来るまで、すべてのサイコロを3個に増やします。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/beddi-excalibur.jpg" alt="ベディの固有カード「聖剣・抜剣」" loading="lazy">
+          <div><span class="effect-label">ベディ</span><h3>聖剣・抜剣</h3><p>サイコロの出目を15に固定し、振らずに効果を適用します。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/mishiro-unique-card.jpg" alt="ミシロの固有カード「単機自立型殲滅兵器（ケリュケイオン）」" loading="lazy">
+          <div><span class="effect-label">ミシロ</span><h3>単機自立型殲滅兵器（ケリュケイオン）</h3><p>自分のHPを3減らし、この手番の基礎攻撃力を9上げます。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/musashi-gatotsu.jpg" alt="ムサシの固有カード「牙突」" loading="lazy">
+          <div><span class="effect-label">ムサシ</span><h3>牙突</h3><p>相手の防御力を無視して攻撃します。</p></div>
+        </article>
+        <article class="unique-effect-card">
+          <img src="Resonance%20Feel/ボードゲーム：カード/固有/lilith-soul-drain.jpg" alt="リリスの固有カード「魂吸収」" loading="lazy">
+          <div><span class="effect-label">リリス</span><h3>魂吸収</h3><p>相手のHPが減った場合、減った分だけ自分のHPを回復します。</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html#top"><span class="brand-mark" aria-hidden="true">R</span><span>RESONANCE <b>FEEL</b></span></a>
+    <p>PLAY YOUR STORY. FIND YOUR RESONANCE.</p>
+    <span class="copyright">© Resonance Feel</span>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="ページの先頭へ">↑</a>
+</body>
+</html>
