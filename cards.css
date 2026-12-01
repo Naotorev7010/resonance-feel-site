@@ -51,6 +51,14 @@
 .effect-card p { margin: 0; color: #686b63; font-size: 12px; line-height: 1.9; }
 .effect-card--dark p { color: #b6b8b2; }
 
+@media (min-width: 901px) {
+  #battle-cards .effect-card:last-child,
+  #defense-cards .effect-card:last-child,
+  #other-cards .effect-card:last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  #recovery-cards .effect-card:last-child { grid-column: 1 / -1; }
+}
 @media (max-width: 900px) {
   .card-library-hero { min-height: 400px; padding-right: 5vw; padding-left: 5vw; }
   .card-usage { padding-right: 5vw; padding-left: 5vw; }
