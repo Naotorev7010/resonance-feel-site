@@ -236,8 +236,9 @@ img { display: block; max-width: 100%; }
 .cards-detail-link { margin-top: 22px; }
 
 .character-section { background: #1b1e1b; }
-.character-intro { display: flex; justify-content: space-between; align-items: end; gap: 35px; }
-.character-intro .heading-copy { max-width: 365px; margin-bottom: 8px; }
+.character-intro { display: block; }
+.character-intro .heading-copy { max-width: none; margin: 18px 0 0; }
+.character-summary { white-space: nowrap; }
 .character-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: 12px; margin-top: 39px; }
 .character-card { position: relative; display: block; min-height: 280px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: linear-gradient(145deg,#282b27,#131513); color: inherit; text-decoration: none; }
 .character-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center 38%; padding: 8px 6px 48px; transition: transform .35s ease; }
@@ -277,6 +278,7 @@ img { display: block; max-width: 100%; }
 .back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
 
 @media (max-width: 900px) {
+  .character-summary { white-space: normal; }
   .site-header { padding-right: 5vw; padding-left: 5vw; }
   .primary-nav { gap: 18px; }
   .hero { min-height: 670px; padding-right: 5vw; padding-left: 5vw; }
