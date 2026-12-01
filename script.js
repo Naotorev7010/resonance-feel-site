@@ -120,6 +120,10 @@ function playHeroEntrance() {
     const slot = index % 3;
     figure.dataset.side = side;
     figure.dataset.slot = String(slot);
+    if (reducedMotion.matches) {
+      landFigure(figure);
+      return;
+    }
     figure.style.animationDelay = `${0.15 + index * 0.3}s`;
     figure.classList.remove("is-landed");
     figure.classList.add("is-entering");
@@ -130,10 +134,4 @@ function playHeroEntrance() {
   });
 }
 
-if (heroCharacters) {
-  if (reducedMotion.matches) {
-    [...heroCharacters.querySelectorAll(".hero-char")].forEach((figure) => landFigure(figure));
-  } else {
-    playHeroEntrance();
-  }
-}
+if (heroCharacters) playHeroEntrance();

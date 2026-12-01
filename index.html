@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#111312">
   <meta name="description" content="ボードゲーム Resonance Feel の遊び方を、準備からバトルまでわかりやすく紹介します。">
   <title>遊び方ガイド | Resonance Feel</title>
-  <link rel="stylesheet" href="style.css?v=20261201-map-tile-images">
-  <script src="script.js?v=20261201-glitch-5s" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261201-hero-entrance">
+  <script src="script.js?v=20261201-hero-entrance" defer></script>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"></div>
@@ -33,6 +33,7 @@
   <main>
     <section class="hero" id="top">
       <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-characters" aria-hidden="true"></div>
       <div class="hero-content">
 
         <h1>ひと振りごとに、<br><span>物語が動き出す。</span></h1>
@@ -134,7 +135,7 @@
         <article class="tile-card"><img class="tile-image" src="Resonance%20Feel/map-tiles/card-swap.png?v=20261201-cropped" alt="" loading="lazy"><div><h3>入れ替えマス</h3><p>山札の上から4枚を見て、好きな順番で戻す。</p></div></article>
         <article class="tile-card"><img class="tile-image" src="Resonance%20Feel/map-tiles/dice.png?v=20261201-trimmed" alt="" loading="lazy"><div><h3>サイコロマス</h3><p>もう一度サイコロを振る。</p></div></article>
         <article class="tile-card"><img class="tile-image" src="Resonance%20Feel/map-tiles/warp.png?v=20261201-trimmed2" alt="" loading="lazy"><div><h3>ワープマス</h3><p>止まったマス以外の、同じマークのマスへ移動。</p></div></article>
-        <article class="tile-card"><img class="tile-image tile-board-preview" src="Resonance%20Feel/ボードゲームテストプレイ用データ/Mapボード全体-web.jpg" alt="" loading="lazy"><div><h3>スタート・中央マス</h3><p>スタート地点ではHPを3回復。中央マスではHPを5回復。</p></div></article>
+        <article class="tile-card"><div><h3>スタート・中央マス</h3><p>スタート地点ではHPを3回復。中央マスではHPを5回復。</p></div></article>
       </div>
       <p class="movement-tip"><span aria-hidden="true">↗</span> 進む方向は自由。ただし、一度通った道を後戻りすることはできません。</p>
     </section>
