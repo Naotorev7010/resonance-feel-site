@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+.world-page .primary-nav a[aria-current="page"] { color: var(--lime); }
+
+.world-hero {
+  display: flex;
+  min-height: 430px;
+  align-items: end;
+  padding: 150px max(5vw, calc((100vw - var(--content)) / 2)) 70px;
+  border-bottom: 1px solid rgba(196,241,100,.3);
+  background:
+    radial-gradient(ellipse at 82% 50%, rgba(128,77,165,.22), transparent 38%),
+    radial-gradient(ellipse at 12% 100%, rgba(104,132,58,.15), transparent 36%),
+    #111312;
+}
+.world-hero-inner { width: min(100%, var(--content)); margin: 0 auto; }
+.world-eyebrow, .world-section-label { margin: 0 0 15px; color: var(--lime); font-size: 11px; font-weight: 700; letter-spacing: .2em; }
+.world-hero h1 { margin: 0; font-size: clamp(36px, 5vw, 62px); font-weight: 600; line-height: 1.35; }
+
+.world-writing-section { min-height: 60vh; padding: 64px max(5vw, calc((100vw - var(--content)) / 2)); background: #171a18; }
+.world-writing-inner { width: min(100%, 840px); margin: 0 auto; }
+.world-section-label { margin-bottom: 8px; }
+.world-writing-inner h2 { margin: 0 0 26px; font-size: clamp(24px, 3vw, 34px); font-weight: 500; }
+.world-article { min-height: 420px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.13); }
+.world-article h3 { margin: 1.8em 0 .6em; color: var(--lime); font-size: 20px; font-weight: 500; }
+.world-article p { margin: 0 0 1.5em; color: #c0c2bc; line-height: 2; }
+
+@media (max-width: 900px) {
+  .world-hero { padding-right: 5vw; padding-left: 5vw; }
+  .world-writing-section { padding-right: 5vw; padding-left: 5vw; }
+}
+@media (max-width: 640px) {
+  .world-hero { min-height: 390px; padding: 125px 7vw 52px; }
+  .world-writing-section { min-height: 55vh; padding: 48px 7vw; }
+  .world-article { min-height: 340px; }
+}
