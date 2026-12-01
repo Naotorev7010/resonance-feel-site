@@ -173,14 +173,14 @@ img { display: block; max-width: 100%; }
 .flow-section { background: #1b1e1b; }
 .heading-light .section-index { border-color: rgba(196,241,100,.5); }
 .phase-grid { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 47px; border-top: 1px solid rgba(255,255,255,.17); border-bottom: 1px solid rgba(255,255,255,.17); }
-.phase-card { position: relative; min-height: 244px; padding: 25px 22px 19px; border-right: 1px solid rgba(255,255,255,.13); }
+.phase-card { position: relative; display: flex; flex-direction: column; min-height: 244px; padding: 25px 22px 19px; border-right: 1px solid rgba(255,255,255,.13); }
 .phase-card:first-child { border-left: 1px solid rgba(255,255,255,.13); }
 .phase-number { color: #9a9e95; font-family: Georgia, serif; font-size: 13px; }
 .phase-icon { display: grid; width: 39px; height: 39px; margin: 23px 0 13px; place-items: center; border-radius: 50%; background: var(--lime); color: var(--ink); font-size: 23px; }
 .phase-card:nth-child(3) .phase-icon { background: var(--red); }
 .phase-card h3 { margin: 0; font-size: 14px; font-weight: 500; }
 .phase-card p { margin: 9px 0 20px; color: var(--muted); font-size: 12px; }
-.phase-tag { color: #92968d; font-size: 10px; letter-spacing: .17em; }
+.phase-tag { margin-top: auto; color: #92968d; font-size: 10px; letter-spacing: .17em; }
 .phase-footnote { margin: 18px 0 0; color: #b6b9b1; font-size: 12px; }
 .phase-footnote span { display: inline-grid; width: 17px; height: 17px; margin-right: 8px; place-items: center; border-radius: 50%; background: var(--lime); color: var(--ink); font-weight: 700; }
 
