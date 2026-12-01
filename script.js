@@ -81,7 +81,6 @@ if (!reducedMotion.matches) {
 
 /* Hero character entrance: characters enter from the left in left-to-right slot order, with a random character in each slot. Hero only. */
 const heroCharacters = document.querySelector(".hero-characters");
-const replayEntrance = document.querySelector("#replay-hero-entrance");
 const heroCast = [
   { name: "トウカ", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/トウカミニ.png" },
   { name: "フェン", src: "Resonance%20Feel/ボードゲーム：キャラクター/ミニキャラ/フェンミニ.png" },
@@ -136,8 +135,5 @@ if (heroCharacters) {
     [...heroCharacters.querySelectorAll(".hero-char")].forEach((figure) => landFigure(figure));
   } else {
     playHeroEntrance();
-  }
-  if (replayEntrance) {
-    replayEntrance.addEventListener("click", playHeroEntrance);
   }
 }

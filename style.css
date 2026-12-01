@@ -364,13 +364,11 @@ img { display: block; max-width: 100%; }
 
 /* Keep non-heading copy consistent while preserving decorative marks. */
 body { font-size: 15px !important; }
-body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark, .logo-mark *, .battle-decoration, .tile-icon, .note-symbol, .phase-icon, .side-icon, .versus, .card-type-icon, .brand-mark, .back-to-top, .hero-replay, .hero-replay *) {
+body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark, .logo-mark *, .battle-decoration, .tile-icon, .note-symbol, .phase-icon, .side-icon, .versus, .card-type-icon, .brand-mark, .back-to-top) {
   font-size: 15px !important;
 }
 
 /* Hero character entrance: 6 characters fly in from the left, left to right, hero only. */
-.hero-replay { display: inline-flex; margin-top: 28px; padding: 0; border: 0; background: transparent; color: var(--lime); font-size: 10px !important; cursor: pointer; }
-.hero-replay span { margin-left: 8px; }
 .hero-characters { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .hero-char { position: absolute; width: clamp(84px, 11vw, 150px); margin: 0; text-align: center; }
 .hero-char img { width: 100%; height: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,.45)); }
