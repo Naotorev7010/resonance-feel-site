@@ -66,6 +66,14 @@ a { color: inherit; }
   font-weight: 500;
 }
 
+.character-description {
+  margin: 24px auto 0;
+  color: var(--page-muted);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: left;
+}
+
 .character-card-preview {
   margin: 30px auto 24px;
   overflow: hidden;
@@ -78,6 +86,40 @@ a { color: inherit; }
   display: block;
   width: 100%;
   height: auto;
+}
+
+.character-unique-card {
+  margin-top: 56px;
+  padding-top: 34px;
+  border-top: 1px solid rgba(255,255,255,.12);
+}
+
+.character-unique-card h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.unique-card-preview {
+  width: min(100%, 360px);
+  margin: 20px auto 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.18);
+  background: #111311;
+  box-shadow: 0 18px 55px rgba(0,0,0,.32);
+}
+
+.unique-card-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.unique-card-effect {
+  margin: 16px 0 0;
+  color: var(--page-muted);
+  font-size: 14px;
+  line-height: 1.8;
 }
 
 .character-page-footer {
