@@ -27,8 +27,8 @@
 .card-usage-grid p, .card-usage-note { margin: 0; color: #b6b8b2; font-size: 12px; line-height: 1.9; }
 .card-usage-note { margin-top: 17px; }
 
-.card-category-nav { position: sticky; z-index: 6; top: 0; display: flex; justify-content: center; gap: 8px; padding: 13px 5vw; border-bottom: 1px solid rgba(255,255,255,.12); background: rgba(17,19,18,.96); backdrop-filter: blur(12px); }
-.card-category-nav a { padding: 7px 14px; border: 1px solid rgba(255,255,255,.15); color: #d6d8d1; font-size: 12px; transition: border-color .2s,color .2s; }
+.card-category-nav { position: sticky; z-index: 6; top: 0; display: flex; justify-content: center; gap: 12px; padding: 13px 5vw; border-bottom: 1px solid rgba(255,255,255,.12); background: rgba(17,19,18,.96); backdrop-filter: blur(12px); }
+.card-category-nav a { padding: 10.5px 21px; border: 1.5px solid rgba(255,255,255,.15); color: #d6d8d1; font-size: 22.5px !important; line-height: 1.8; transition: border-color .2s,color .2s; }
 .card-category-nav a:hover, .card-category-nav a:focus-visible { border-color: var(--lime); color: var(--lime); }
 
 .catalog-section { padding: 76px max(5vw, calc((100vw - var(--content)) / 2)); background: #171a18; scroll-margin-top: 58px; }
@@ -75,7 +75,7 @@
   .card-usage-grid { grid-template-columns: 1fr; }
   .card-usage-grid article { min-height: 0; padding: 16px; }
   .card-category-nav { position: static; justify-content: flex-start; overflow-x: auto; padding: 10px 7vw; }
-  .card-category-nav a { flex: 0 0 auto; padding: 7px 11px; font-size: 11px; }
+  .card-category-nav a { flex: 0 0 auto; padding: 10.5px 16.5px; }
   .catalog-section { padding: 55px 7vw; }
   .effect-grid { grid-template-columns: 1fr; }
   .effect-card { min-height: 0; padding: 17px; }
