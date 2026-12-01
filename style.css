@@ -188,9 +188,9 @@ img { display: block; max-width: 100%; }
 .movement-section .eyebrow { color: #63823b; }
 .movement-section .section-index { border-color: rgba(99,130,59,.55); }
 .tile-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 28px; margin-top: 38px; border-top: 1px solid rgba(17,19,18,.16); }
-.tile-card { display: flex; min-height: 91px; align-items: center; gap: 17px; border-bottom: 1px solid rgba(17,19,18,.16); }
-.tile-icon { display: grid; flex: 0 0 36px; width: 36px; height: 36px; place-items: center; border-radius: 50%; font-size: 21px; font-weight: 700; }
-.tile-blue { background: #dce8f8; color: #4c77af; }.tile-green { background: #deefdb; color: #57964b; }.tile-red { background: #f4dedb; color: #be514b; }.tile-violet { background: #e9e0f6; color: #7d59b0; }.tile-gold { background: #f3e9c9; color: #9d7d2d; }
+.tile-card { display: flex; min-height: 102px; align-items: center; gap: 17px; border-bottom: 1px solid rgba(17,19,18,.16); }
+.tile-image { flex: 0 0 90px; width: 90px; height: 90px; border-radius: 50%; background: #fff; object-fit: cover; object-position: center 42%; }
+.tile-board-preview { flex-basis: 108px; width: 108px; height: 72px; border-radius: 4px; background: #dedbd3; object-fit: contain; object-position: center; }
 .tile-card h3 { margin: 0; font-size: 12px; }
 .tile-card p { margin: 4px 0 0; color: #686b63; font-size: 15px; }
 .movement-tip { margin: 24px 0 0; padding: 13px 16px; background: rgba(17,19,18,.06); color: #53564f; font-size: 13px; }
@@ -361,7 +361,7 @@ img { display: block; max-width: 100%; }
 
 /* Keep non-heading copy consistent while preserving decorative marks. */
 body { font-size: 15px !important; }
-body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark, .logo-mark *, .battle-decoration, .tile-icon, .note-symbol, .phase-icon, .side-icon, .versus, .card-type-icon, .brand-mark, .back-to-top) {
+body :not(h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 *, .logo-mark, .logo-mark *, .battle-decoration, .note-symbol, .phase-icon, .side-icon, .versus, .card-type-icon, .brand-mark, .back-to-top) {
   font-size: 15px !important;
 }
 
