@@ -61,7 +61,7 @@ const glitchLogos = [...document.querySelectorAll(".glitch-logo")];
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 if (!reducedMotion.matches) {
-  glitchLogos.forEach((logo, index) => {
+  glitchLogos.forEach((logo) => {
     const triggerGlitch = () => {
       logo.classList.add("is-glitching");
       window.setTimeout(() => logo.classList.remove("is-glitching"), 220);
@@ -71,7 +71,7 @@ if (!reducedMotion.matches) {
       window.setTimeout(() => {
         triggerGlitch();
         scheduleGlitch();
-      }, 2800 + Math.random() * 4200 + index * 260);
+      }, 5000);
     };
 
     logo.addEventListener("pointerenter", triggerGlitch);
